@@ -1,0 +1,95 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f7eded;
+    margin: 20px;
+    padding: 20px;
+    overflow-y: hidden;
+    height: 100%;
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+}
+
+.container {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Estilos para o formulário de cadastro */
+
+#taskList {
+    width: 60%;
+    max-height: 300px;
+    overflow-y: auto;
+    overflow-x: auto;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#taskList h2 {
+    padding: 20px 20px 10px 20px;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+#taskTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 20px 20px 20px;
+}
+
+#taskTable th, #taskTable td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+#taskTable thead th {
+    background-color: #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+#taskTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}       
+
+#taskTable tr:hover {
+    background-color: #f1f1f1;
+}   
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#taskTable button:nth-child(2) {
+    background-color: #f44336;
+}
+
+#taskTable button:nth-child(2):hover {
+    background-color: #d32f2f;
+}
+    
